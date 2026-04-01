@@ -1,0 +1,76 @@
+*{
+margin: 20px auto;
+}
+
+header {
+            background-color: #FFC8AE;
+            border: 3px; 
+            border-color:#BD081C ;
+              border-style: solid;
+            width: 1264px;
+            height: 224px;
+        }
+        nav{
+            background-color:#E0FFA8;
+            border: 3px; 
+            border-color:#598527 ;
+            border-style: solid;
+            width: 1166px;
+            height: 111px;
+        }
+        main{
+        background-color:#FFC8AE; 
+        border: 3px; 
+        border-color:#BD081C ;
+        border-style: solid;
+        width:1264px ;
+        height: 679px;
+        display: flex;
+            
+        }
+
+        article{
+            background-color:#DDDDDD;
+            border: 3px; 
+            border-color:#464646 ;
+            border-style: solid;
+            width: 980px;
+            height: 561px;
+        }
+        section{
+            background-color:#CCFFFF;
+            border: 3px; 
+            border-color:#0F62A4;
+            border-style: solid;
+            width: 889px;
+            height: 122px;
+        }
+
+        aside{  background-color:#DDDDDD;
+            border: 3px; 
+            border-color:#464646;
+            border-style: solid;
+            width:168px;
+            height:559px;
+        }
+        footer{
+            background-color:#FFC8AE;
+            border: 3px; 
+            border-color:#BD081C ;
+            border-style: solid;
+            width: 1264px;
+            height: 224px;
+
+}
+   header>p
+   {background-color: #BD081C;
+    color: #feffff;
+    width: 140px;
+    height: 38px;
+    font-size: 23.8px;
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: -3px;
+    margin-right: -100px;
+}
+
